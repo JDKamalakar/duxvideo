@@ -1,0 +1,43 @@
+## v0.8.0
+
+- `[feat]` Brand-new OTT-style playlist mode with split streaming layout, poster view, episode grid, and linked season grouping
+- `[feat]` Online metadata fetching for OTT playlist mode (LiveChart.me & Jikan/MAL for anime; TMDB & TheTVDB for movies/TV) with seasons, cast, characters, and media tabs
+- `[feat]` Upgraded app sidebar (`AppSidebarRail`) across all DUX apps to match the Settings sidebar style (circular accented icon badges, `Theme.selectedContainer` active state, ripple feedback, keyboard-only focus ring, smooth first/mid/last corner morph, thinner/longer in-sidebar floating reveal pill)
+- `[feat]` Unified Settings slider UI across all apps (top-right value label with click-to-edit on editable sliders; `0.5px` stepped Focus Ring thickness slider with stops)
+- `[feat]` Wired `Window layout` mode (`Integrated` / `Handle` / `Hidden`) with drag handle pill (`OpenHandCursor` / `ClosedHandCursor`), `Ctrl+Q` close shortcut, smooth disabled subtitle animation, and fixed inverted `ownWindowDecorations` binding across all apps
+- `[feat]` Custom theme JSON picker now uses the in-app `DCommon.FileBrowser` `FileBrowserModal` instead of the system portal; animated `colorSource`, `Typography`, and `Motion` row transitions
+- `[feat]` Added Typography **Family**, **Monospace family**, and **Display family** dropdowns (hiding Weight/Scale in Auto mode) and updated Motion duration options (`Off`, `Shorter`, `Short`, `Medium`, `Long`, `Longer`) across all apps
+- `[feat]` Added OTT Media tab right-click menu (**Set as season poster** / **Set as season playlist cover**) with selected frame and `Poster` / `Cover` badge UI
+- `[feat]` Added search bar, fixed scrollable height, and single-line marquee scrolling to **Save to playlist**, **Move to playlist**, and **Link Season** popups (restyled **Link Season** to match **Save to playlist**)
+- `[feat]` Added `Esc` back-navigation from any playlist or album/folder to its parent category page and smoothed floating sidebar transition in OTT mode
+- `[fix]` Reorganized Video Settings **Playback** and **Library & folders** tabs (removed duplicate cards, moved Library/OTT/Metadata cards to proper sections, wired `autoHideControls`, updated `Extended volume` description)
+- `[fix]` Fixed stale Series and Season dropdown button labels in the metadata editor after selection (`DDropdown` binding break)
+- `[fix]` Fixed duplicate `Current` badge on anime Seasons tab, excluded current playlist from **Link Season**, and fixed season linking metadata/cover fetch (`ottAnimeProviderPriority` / `ottNonAnimeProviderPriority` + direct detail flags)
+- `[fix]` Fixed OTT Episodes selection (`selectedPaths`, `toggleSelect`, checkbox z-order, inset selection frame) and added selection UI to Quick Access playlist cards
+- `[fix]` Updated `DCommon` to latest `dux-qml-common` with backward-compat radius/`reserveText` properties and open-dropdown marquee scroll
+
+## v0.7.0
+
+- `[feat]` Audio & Subtitle `DDropdown` selectors with live `MediaPlayer` track switching and external subtitle file picker
+- `[feat]` Subtitle appearance customization in Settings (container toggle, color, opacity, corner radius, font size, text color)
+- `[feat]` Session restoration remembering last video, queue/playlist/folder, timestamp, playback speed, audio track, and subtitle track
+- `[feat]` Picture-in-Picture (PIP) playback window
+- `[feat]` Media Codec diagnostics category in Settings (supported, installed, missing, unsupported codecs)
+- `[feat]` Keyboard shortcuts `C` (subtitles), `X` (audio), `Z` (loop), `F` (fullscreen) with toast feedback and right-click context menu
+- `[feat]` Per-playlist shuffle/loop persistence, sort popup (`A-Z`, `Z-A`, `Reverse`), and playlist drawer animations
+- `[fix]` Renamed `dankvideo` → `duxvideo` and updated App IDs for dynamic theme icons
+- `[fix]` Fixed locked-state playlist/queue pill click opening the sidebar, single-video playback controls, special-character URL encoding, and rounded thumbnail clipping
+- `[fix]` Updated README with app logo and trimmed feature list
+
+## v0.6.0
+
+- `[feat]` Complete Redesign for Settings, Entire App (Library, Albums, Playlists, Video Player), and Sidebar
+- `[feat]` Added Customizable Sidebar & its variants (Icons only, Below icons, Next to icons, Floating sidebar)
+- `[feat]` Added Appearance Settings similar to DFiles
+- `[feat]` Dedicated Settings Category for keyboard shortcuts
+- `[feat]` Quick Access section, Add Folder button, and custom tinted pin button on Video Albums page
+- `[feat]` Matched Video Albums grid to Gallery `AlbumCard` UI (2x2 thumbnail preview, centered text, hover scale)
+- `[feat]` Renamed "Folders" to "Albums" in sidebar and settings
+- `[feat]` Added **Include hidden files** toggle and unified Filter & Sort popup
+- `[fix]` Persisted pinned folders, filter/sort settings, and enabled search on Video Albums page
+- `[fix]` Removed duplicate QML IDs and fixed `VideoGalleryView` brace nesting
